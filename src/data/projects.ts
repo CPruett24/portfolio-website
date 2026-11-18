@@ -333,7 +333,7 @@ export const projects: Project[] = [
       "Cross-device synchronization — maintain consistent memory, preferences, and workflows across supported devices."
     ],
 
-    github: "https://github.com/CPruett24/jarvis-ai-platform",
+    github: "https://github.com/CPruett24/jarvis-showcase",
 
     image: "/images/projects/jarvis.png",
 
