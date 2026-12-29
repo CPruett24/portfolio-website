@@ -114,8 +114,8 @@ export default function TermsPage() {
           </h2>
 
           <p className="mt-3">
-            This website and its contents are provided on an "as is" and "as
-            available" basis without warranties of any kind, whether express or
+            This website and its contents are provided on an &quot;as is&quot; and &quot;as
+            available&quot; basis without warranties of any kind, whether express or
             implied. While reasonable efforts are made to maintain accurate,
             current, and reliable information, no guarantee is made regarding
             the completeness, accuracy, availability, or reliability of the

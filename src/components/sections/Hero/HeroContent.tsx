@@ -43,10 +43,13 @@ export default function HeroContent() {
           <br />
           <br />
 
-          Currently building{" "}
-          <span className="font-semibold text-white">JARVIS</span>, a modular
-          personal AI platform exploring voice interaction, persistent memory,
-          intelligent automation, and multimodal capabilities.
+          I&apos;m a Florida Atlantic University Computer Science graduate (B.A.,
+          magna cum laude) with minors in Artificial Intelligence and
+          Cybersecurity. I&apos;m seeking full-time engineering opportunities and
+          currently developing{" "}
+          <span className="font-semibold text-white">JARVIS</span>, a local-first
+          AI platform with voice interaction, persistent memory, and validated
+          capability routing.
         </p>
 
         <div className="mt-8">

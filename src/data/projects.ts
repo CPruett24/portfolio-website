@@ -6,7 +6,7 @@ export const projects: Project[] = [
 
     title: "JARVIS",
 
-    tagline: "Modular Local AI Assistant with Voice Interaction, Persistent Memory, and Extensible Architecture",
+    tagline: "Local-First Personal AI Platform with Voice, Memory, and Evidence-Backed Developer Assistance",
 
     projectType: "Personal Project",
 
@@ -15,13 +15,13 @@ export const projects: Project[] = [
     status: "Active Development",
 
     shortDescription:
-      "JARVIS is a modular AI assistant designed to run locally while combining voice interaction, persistent memory, local language models, and an extensible software architecture. The long-term vision is to evolve JARVIS into an intelligent desktop operating layer capable of automating workflows, understanding its environment, and acting as a personalized AI companion.",
+      "JARVIS is a local-first personal AI operating platform built in Python. It combines local language model inference, interruptible voice interaction, persistent memory, evidence-backed project analysis, and validated capability routing. Its public showcase documents implemented, partial, and planned capabilities separately.",
 
     problem:
       "Most commercial AI assistants rely heavily on cloud infrastructure, have limited personalization, and provide little control over long-term memory or automation. I wanted to build an assistant that prioritizes privacy, local execution, modular software design, and future expandability while serving as a long-term engineering project.",
 
     solution:
-      "I designed JARVIS as a modular Python application that separates voice recognition, command routing, persistent memory, AI reasoning, and future integrations into independent services. Using SQLite, SQLAlchemy, SpeechRecognition, and Ollama allows the assistant to run locally while remaining highly extensible as new capabilities are introduced.",
+      "I built a modular Python application around the application layer: durable state, provider integration, cancellation-aware voice interaction, bounded source analysis, capability availability checks, and execution/result validation. SQLite-backed memory distinguishes stored information from model interpretation and tool results. The showcase publishes high-level documentation only; the implementation remains private.",
 
     timeline: [
       {
@@ -37,181 +37,70 @@ export const projects: Project[] = [
       {
         title: "Local Intelligence",
         description:
-          "Integrated Ollama to provide private local language model inference without requiring external AI APIs."
+          "Integrated configurable Ollama inference, with model-aware controls documented in the public showcase."
+      },
+      {
+        title: "Grounded Engineering Assistance",
+        description:
+          "Added evidence-backed source explanations, bounded static relationship analysis, and validated capability routing."
       },
       {
         title: "Future Expansion",
         description:
-          "Currently expanding toward desktop automation, computer vision, email management, calendar integration, and multi-agent workflows."
+          "Documented partial and planned work separately; broad desktop control, general code execution, and live email/calendar integrations remain future scope."
       }
     ],
 
     architecture: [
-        {
-            title: "Voice Input",
-
-            description:
-            "Captures spoken commands from the user through the microphone.",
-
-            responsibilities: [
-            "Microphone input",
-            "Audio capture",
-            "Speech recording",
-            ],
-
-            technologies: [
-            "SpeechRecognition",
-            "PyAudio",
-            ],
-
-            why:
-            "Provides the primary interface between the user and JARVIS.",
-        },
-
-        {
-            title: "Speech Recognition",
-
-            description:
-            "Converts spoken audio into text that can be processed by the assistant.",
-
-            responsibilities: [
-            "Speech transcription",
-            "Noise handling",
-            "Text generation",
-            ],
-
-            technologies: [
-            "SpeechRecognition",
-            "Google Speech API",
-            ],
-
-            why:
-            "Transforms natural speech into structured input for downstream processing.",
-        },
-
-        {
-            title: "Command Router",
-
-            description:
-            "Determines how every request should be processed and dispatches it to the correct service.",
-
-            responsibilities: [
-            "Intent detection",
-            "Command routing",
-            "Service dispatch",
-            ],
-
-            technologies: [
-            "Python",
-            "Custom routing logic",
-            ],
-
-            why:
-            "Separating routing from implementation keeps the architecture modular and easy to extend.",
-        },
-
-        {
-            title: "Memory Service",
-
-            description:
-            "Stores and retrieves long-term information about previous conversations and user preferences.",
-
-            responsibilities: [
-            "Memory storage",
-            "Memory retrieval",
-            "Context management",
-            ],
-
-            technologies: [
-            "SQLAlchemy",
-            "SQLite",
-            ],
-
-            why:
-            "Persistent memory enables personalized interactions across sessions.",
-        },
-
-        {
-            title: "Ollama Local LLM",
-
-            description:
-            "Runs a local large language model to generate intelligent responses while keeping user data private.",
-
-            responsibilities: [
-            "Reasoning",
-            "Response generation",
-            "Question answering",
-            ],
-
-            technologies: [
-            "Ollama",
-            "Llama 3.1",
-            ],
-
-            why:
-            "Running models locally eliminates cloud dependency and improves privacy.",
-        },
-
-        {
-            title: "Response Generation",
-
-            description:
-            "Combines routing, memory, and AI output into a final response.",
-
-            responsibilities: [
-            "Response assembly",
-            "Formatting",
-            "Conversation flow",
-            ],
-
-            technologies: [
-            "Python",
-            ],
-
-            why:
-            "Centralizing response generation keeps the system consistent and easier to maintain.",
-        },
-
-        {
-            title: "Text-to-Speech",
-
-            description:
-            "Converts generated text back into spoken audio.",
-
-            responsibilities: [
-            "Voice synthesis",
-            "Audio playback",
-            ],
-
-            technologies: [
-            "pyttsx3",
-            ],
-
-            why:
-            "Provides natural conversational interaction for the user.",
-        },
+      { title: "Conversation and Context", description: "Coordinates terminal and voice conversation, context, and cancellation-aware responses.", responsibilities: ["Conversation flow", "Context management", "Cancellation"], technologies: ["Python"], why: "Keeps conversational state and provider details behind service boundaries." },
+      { title: "Capability Routing", description: "Checks registered capability availability and validates execution and results.", responsibilities: ["Availability checks", "Dispatch", "Result validation"], technologies: ["Python"], why: "Responses reflect supported capabilities and actual outcomes." },
+      { title: "Memory and History", description: "Persists and selectively retrieves attributed personal context across sessions.", responsibilities: ["Memory storage", "Retrieval", "Conversation history"], technologies: ["SQLite", "SQLAlchemy"], why: "Separates remembered facts from new recommendations." },
+      { title: "Local Model Provider", description: "Connects the assistant to configurable local language models.", responsibilities: ["Inference", "Provider integration", "Model controls"], technologies: ["Ollama"], why: "Supports local-first inference while keeping provider integration replaceable." },
+      { title: "Project Analysis", description: "Produces referenced source explanations and bounded static relationships for authorized projects.", responsibilities: ["Source inspection", "Reference reporting", "Static relationship analysis"], technologies: ["Python"], why: "Makes project answers inspectable without presenting static relationships as runtime proof." },
     ],
 
     features: [
-      "Wake-word voice activation",
-      "Persistent long-term memory",
-      "Local language model inference",
-      "Modular command routing",
-      "SQLite-backed memory storage",
-      "Conversation history",
-      "Extensible service architecture",
-      "Offline-first design"
+      "Voice and terminal interaction",
+      "Persistent memory and conversation context",
+      "Evidence-backed source analysis",
+      "Validated routing for registered capabilities",
+      "Local language model inference with Ollama",
+      "2,353 passing automated regression tests; 4 skipped in a recorded guarded offline run"
     ],
+
+    capabilityGroups: {
+      implemented: [
+        "Local Ollama inference; SQLite-backed memory and conversation history.",
+        "Wake-word/session voice interaction with cancellation-aware speech delivery.",
+        "Referenced source explanations and bounded static call/import relationships.",
+        "Registered time, read-only Git, memory, and unfinished-task capabilities with availability and result validation.",
+        "Persistent goal, task, and plan services; external-agent adapter foundation."
+      ],
+      partial: [
+        "Voice responsiveness and model answer quality require live evaluation.",
+        "Speech and provider integrations support local options; optional external providers may transmit data to their services."
+      ],
+      planned: [
+        "Reliable reminders and general multi-agent orchestration.",
+        "General code modification and test execution; broad desktop/browser control.",
+        "Live calendar/email integration, proactive assistance, and secure cross-device access."
+      ]
+    },
 
     technologies: [
       "Python",
       "SQLite",
       "SQLAlchemy",
       "Ollama",
-      "SpeechRecognition"
+      "Faster-Whisper",
+      "Streamlit"
     ],
 
     metrics: [
+        {
+            label: "Recorded guarded offline verification",
+            value: "2,353 passed; 4 skipped",
+        },
         {
             label: "Language",
             value: "Python",
@@ -222,11 +111,7 @@ export const projects: Project[] = [
         },
         {
             label: "AI",
-            value: "Local LLM",
-        },
-        {
-            label: "Status",
-            value: "Active",
+            value: "Ollama",
         },
     ],
 
@@ -257,7 +142,7 @@ export const projects: Project[] = [
 
         tradeoffs: [
           "Requires more local hardware resources",
-          "No recurring API costs",
+          "Local inference option",
           "Offline operation"
         ],
 
@@ -323,14 +208,9 @@ export const projects: Project[] = [
     ],
 
     futureWork: [
-      "Desktop automation — allow JARVIS to execute controlled actions across the local operating system.",
-      "Computer vision — connect cameras to enable object recognition and workspace awareness.",
-      "Email automation — retrieve, summarize, categorize, and assist with email workflows.",
-      "Calendar integration — manage events, scheduling, reminders, and time-based workflows.",
-      "Home server integration — extend JARVIS beyond the local workstation to connected services and infrastructure.",
-      "Multi-agent architecture — allow specialized AI agents to collaborate on complex tasks.",
-      "Natural-language workflows — translate conversational requests into multi-step automated processes.",
-      "Cross-device synchronization — maintain consistent memory, preferences, and workflows across supported devices."
+      "Reliable reminders and general multi-agent orchestration.",
+      "General code modification and test execution; broad desktop and browser control.",
+      "Live calendar and email integrations, proactive assistance, and secure cross-device access."
     ],
 
     github: "https://github.com/CPruett24/jarvis-showcase",
@@ -528,7 +408,7 @@ export const projects: Project[] = [
     metrics: [
         {
             label: "Dataset",
-            value: "50,000+ Fault Records",
+            value: "15 Diagnostic Scenarios",
         },
         {
             label: "Search",
@@ -669,7 +549,7 @@ export const projects: Project[] = [
     status: "Completed",
 
     shortDescription:
-      "VolunteerHub is a collaborative full-stack volunteer management platform developed by a team of software engineering students. My primary responsibility was designing and implementing the backend architecture, including database modeling, REST API development, authentication, and role-based authorization to provide a secure and scalable foundation for the application.",
+      "VolunteerHub is a collaborative full-stack volunteer management platform developed by a software engineering team. My primary responsibility was designing and implementing the backend architecture, including database modeling, REST API development, authentication, and role-based authorization to provide a secure and scalable foundation for the application.",
 
     problem:
       "The project aimed to provide volunteer organizations with a centralized platform for managing volunteers, organizations, events, and user accounts. As the backend developer, my objective was to design a secure, maintainable backend capable of supporting the frontend through well-structured REST APIs while enforcing authentication and authorization across the application.",
@@ -829,7 +709,7 @@ export const projects: Project[] = [
     features: [
       "RESTful API endpoints",
       "JWT authentication",
-      "Role-based authorization",
+      "Role-based authorization across volunteer, organization, and administrator roles",
       "Volunteer management",
       "Organization management",
       "Event management",
@@ -973,5 +853,68 @@ export const projects: Project[] = [
     image: "/images/projects/volunteerhub.png",
 
     featured: false
+  },
+  {
+    slug: "autotrack",
+    title: "AutoTrack",
+    tagline: "Native Vehicle Tracking App for Apple Platforms",
+    projectType: "Personal Project",
+    role: "Developer",
+    status: "In Development",
+    shortDescription: "AutoTrack is an iOS application for managing vehicles and maintenance records, built with Swift, SwiftUI, and SwiftData. It includes persistent local data, service history, and confirmation dialogs.",
+    problem: "Vehicle and maintenance details need to remain organized and available in a straightforward native app.",
+    solution: "AutoTrack uses SwiftUI for its iOS interface and SwiftData for local persistence of vehicle and maintenance information, including service history and confirmation dialogs.",
+    timeline: [
+      { title: "Application Foundation", description: "Started a native vehicle tracking application using Swift and SwiftUI." },
+      { title: "Vehicle and Service Records", description: "Added vehicle management and maintenance records with local persistence and service history." },
+    ],
+    architecture: [
+      { title: "Native Interface", description: "Renders the app experience with SwiftUI.", responsibilities: ["Views", "User interaction"], technologies: ["Swift", "SwiftUI"], why: "Uses Apple's declarative UI framework for a native application." },
+      { title: "Persistence", description: "Stores application data with SwiftData.", responsibilities: ["Data models", "Persistence"], technologies: ["SwiftData"], why: "Provides native persistence for the application's structured data." },
+    ],
+    features: ["Native SwiftUI application", "SwiftData persistence"],
+    technologies: ["Swift", "SwiftUI", "SwiftData"],
+    metrics: [],
+    engineeringDecisions: [
+      { title: "SwiftUI", why: "Builds the user interface with Apple's native declarative framework.", tradeoffs: ["Apple platform focus", "Native interface patterns"], usedFor: ["Application views", "User interaction"] },
+      { title: "SwiftData", why: "Keeps persistence integrated with the Swift application model.", tradeoffs: ["Apple platform focus", "Native data persistence"], usedFor: ["Structured application data"] },
+    ],
+    challenges: ["Designing a clear native workflow for vehicle information."],
+    lessonsLearned: ["Native UI and persistence frameworks can keep an application architecture cohesive."],
+    futureWork: ["Continue developing vehicle tracking workflows."],
+    featured: false,
+  },
+  {
+    slug: "ai-penetration-testing-agent",
+    title: "AI Penetration Testing Agent",
+    tagline: "Scope-Restricted Agent Evaluation in a Local OWASP Juice Shop Environment",
+    projectType: "Personal Project",
+    role: "Developer",
+    status: "Evaluation",
+    shortDescription: "An AI penetration testing agent built with Python, LiteLLM, and Ollama. Its ReAct architecture is restricted to an authorized scope and evaluated against a local OWASP Juice Shop instance.",
+    problem: "Agentic security testing needs explicit scope boundaries and a controlled target so behavior can be evaluated without directing activity at unrelated systems.",
+    solution: "The project combines a ReAct-style agent loop with LiteLLM and Ollama, constraining evaluation to a local OWASP Juice Shop target.",
+    timeline: [
+      { title: "Agent Structure", description: "Built the agent workflow in Python around a scope-restricted ReAct architecture." },
+      { title: "Model Integration", description: "Connected model access through LiteLLM and Ollama." },
+      { title: "Local Evaluation", description: "Evaluated the agent against a local OWASP Juice Shop instance." },
+    ],
+    architecture: [
+      { title: "Scope Boundary", description: "Restricts agent actions to the configured local evaluation target.", responsibilities: ["Target scope", "Action boundary"], technologies: ["Python"], why: "Keeps testing within the authorized lab environment." },
+      { title: "ReAct Agent", description: "Coordinates reasoning and permitted actions in an agent loop with bounded execution.", responsibilities: ["Reasoning", "Bounded execution", "Observation"], technologies: ["Python", "LiteLLM"], why: "Structures the evaluation as iterative reasoning under a defined scope." },
+      { title: "Response Analysis and Evidence", description: "Analyzes HTTP responses and tracks local lab evidence with SHA-256 hashes.", responsibilities: ["HTTP response analysis", "Evidence integrity tracking"], technologies: ["Python", "SHA-256"], why: "Supports review of collected lab evidence while keeping assessment details out of the public case study." },
+      { title: "Local Model and Target", description: "Runs model access through Ollama and evaluates against local OWASP Juice Shop.", responsibilities: ["Model inference", "Local target evaluation"], technologies: ["Ollama", "OWASP Juice Shop"], why: "Keeps the test target in a controlled local environment." },
+    ],
+    features: ["Python agent", "LiteLLM and Ollama integration", "Scope-restricted ReAct architecture", "Bounded execution", "HTTP response analysis", "SHA-256 evidence tracking", "Evaluation against local OWASP Juice Shop"],
+    technologies: ["Python", "LiteLLM", "Ollama", "OWASP Juice Shop", "SHA-256"],
+    metrics: [],
+    engineeringDecisions: [
+      { title: "Scope-Restricted Actions", why: "The agent's evaluation boundary is limited to the local OWASP Juice Shop environment.", tradeoffs: ["Controlled evaluation scope", "Requires explicit boundary configuration"], usedFor: ["Target restriction", "Authorized lab testing"] },
+      { title: "LiteLLM and Ollama", why: "Connects the agent workflow to a locally available model through a model integration layer.", tradeoffs: ["Local model availability", "Provider abstraction"], usedFor: ["Model access", "Agent reasoning"] },
+    ],
+    challenges: ["Keeping agent activity inside the intended evaluation scope."],
+    lessonsLearned: ["Scope boundaries are a core part of designing security testing agents."],
+    futureWork: ["Continue evaluating behavior within the local OWASP Juice Shop environment."],
+    featured: false,
   }
 ];

@@ -1,16 +1,16 @@
 export default function HeroHighlights() {
   const stats = [
     {
-      value: "4",
+      value: "5",
       label: "Engineering Projects",
     },
     {
-      value: "50K+",
-      label: "Vehicle Knowledge Base",
+      value: "2,353",
+      label: "JARVIS Regression Passes",
     },
     {
-      value: "3+",
-      label: "Application Domains",
+      value: "2",
+      label: "Degrees Earned",
     },
     {
       value: "AI",

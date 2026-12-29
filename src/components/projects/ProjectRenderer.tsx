@@ -22,7 +22,7 @@ export default function ProjectRenderer({
     <>
     <div className="grid gap-20 lg:grid-cols-[260px_1fr]">
 
-        <ProjectNavigation />
+        <ProjectNavigation project={project} />
 
         <div>
 
@@ -59,12 +59,13 @@ export default function ProjectRenderer({
             />
         </ProjectSection>
 
-        <ProjectSection
-            id="features"
-            title="Key Features"
-        >
-            <BulletList items={project.features} />
-        </ProjectSection>
+        {project.capabilityGroups ? (
+          <>
+            <ProjectSection id="implemented" title="Implemented"><BulletList items={project.capabilityGroups.implemented} /></ProjectSection>
+            <ProjectSection id="partial" title="Partial / Under Evaluation"><BulletList items={project.capabilityGroups.partial} /></ProjectSection>
+            <ProjectSection id="planned" title="Planned"><BulletList items={project.capabilityGroups.planned} /></ProjectSection>
+          </>
+        ) : <ProjectSection id="features" title="Key Features"><BulletList items={project.features} /></ProjectSection>}
 
         <ProjectSection
             id="technology"

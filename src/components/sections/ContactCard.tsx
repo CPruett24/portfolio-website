@@ -9,9 +9,6 @@ export default function ContactCard({
   value,
   href,
 }: Props) {
-  const isExternal =
-    href.startsWith("http") || href.startsWith("mailto:");
-
   return (
     <a
       href={href}

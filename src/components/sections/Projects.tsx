@@ -14,9 +14,9 @@ export default function Projects() {
     <Section id="projects">
       <SectionHeading
         eyebrow="Featured Work"
-        title="Engineering Projects"
+        title={`${projects.length} Engineering Projects`}
 
-        subtitle="A collection of software engineering projects showcasing artificial intelligence, backend architecture, semantic search, and full-stack application development."
+        subtitle={`${projects.length} projects spanning local AI, cybersecurity, systems, mobile development, semantic search, and backend engineering.`}
       />
 
       {featured && (

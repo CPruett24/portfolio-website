@@ -7,62 +7,40 @@ export default function About() {
       <SectionHeading
         eyebrow="About Me"
         title="Building Software That Makes an Impact"
-        subtitle="I enjoy solving challenging problems through software engineering, with a focus on AI, backend systems, and scalable applications."
+        subtitle="Computer Science graduate focused on AI, systems, and secure software engineering."
       />
-
       <div className="mt-16 grid gap-10 lg:grid-cols-2">
-
         <div className="space-y-6 text-lg leading-8 text-slate-400">
-
           <p>
-            I'm a Computer Science student focused on building intelligent
-            software that solves real-world problems. My work spans AI
-            assistants, backend APIs, machine learning applications, and
-            full-stack systems, with an emphasis on understanding how the
-            pieces fit together and turning ideas into reliable software.
+            I&apos;m a Florida Atlantic University Computer Science graduate with
+            minors in Artificial Intelligence and Cybersecurity. I graduated
+            magna cum laude in December 2026. My work spans AI assistants,
+            backend APIs, machine learning applications, and full-stack systems.
           </p>
-
           <p>
-            My professional experience has given me exposure to structured
-            engineering environments, quality-focused workflows, technical
-            documentation, and collaborative problem solving. Alongside that
-            experience, I've continued building software projects that
-            challenge me to apply what I've learned and develop stronger
-            engineering skills.
+            I earned an Associate in Arts from Eastern Florida State College in
+            December 2023, graduating with honors and a 3.89 GPA. My professional
+            experience at Contec Americas includes electronics assembly,
+            hardware testing, troubleshooting, and quality-focused workflows.
           </p>
-
           <p>
-            I'm especially interested in the intersection of artificial
-            intelligence, software architecture, and automation — building
-            systems that are not only technically interesting, but useful,
-            maintainable, and capable of evolving over time.
+            I&apos;m seeking full-time roles in software engineering, systems
+            engineering, artificial intelligence and machine learning, or
+            cybersecurity. I value useful, maintainable systems with clear
+            boundaries and verifiable behavior.
           </p>
-
         </div>
-
         <div className="rounded-3xl border border-white/10 bg-slate-900/60 p-8 backdrop-blur-xl">
-
-          <h3 className="text-2xl font-bold">
-            Current Focus
-          </h3>
-
+          <h3 className="text-2xl font-bold">Education & Focus</h3>
           <ul className="mt-6 space-y-4 text-slate-300">
-            <li>• Artificial Intelligence</li>
-
-            <li>• Backend Development</li>
-
-            <li>• Full-Stack Applications</li>
-
-            <li>• Machine Learning</li>
-
-            <li>• Software Architecture</li>
-
-            <li>• Intelligent Automation</li>
-            
+            <li>Florida Atlantic University — B.A. Computer Science, magna cum laude (December 2026)</li>
+            <li>Minors in Artificial Intelligence and Cybersecurity</li>
+            <li>Eastern Florida State College — A.A., Honors Graduate (December 2023)</li>
+            <li>Software and Systems Engineering</li>
+            <li>Artificial Intelligence and Machine Learning</li>
+            <li>Cybersecurity</li>
           </ul>
-
         </div>
-
       </div>
     </Section>
   );

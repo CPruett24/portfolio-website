@@ -8,6 +8,7 @@ export default function SocialLinks() {
       <Link
         href={siteConfig.github}
         target="_blank"
+        rel="noopener noreferrer"
         className="transition hover:text-cyan-400"
       >
         GitHub
@@ -16,6 +17,7 @@ export default function SocialLinks() {
       <Link
         href={siteConfig.linkedin}
         target="_blank"
+        rel="noopener noreferrer"
         className="transition hover:text-cyan-400"
       >
         LinkedIn

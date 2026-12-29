@@ -10,8 +10,8 @@ export default function Experience() {
     <Section id="experience">
       <SectionHeading
         eyebrow="Experience"
-        title="My Journey"
-        subtitle="The experiences that have shaped my growth as a software engineer."
+        title="Professional Experience"
+        subtitle="Hands-on computer system assembly, testing, diagnostics, and quality work at Contec Americas."
       />
 
       <div className="mt-16 space-y-8">

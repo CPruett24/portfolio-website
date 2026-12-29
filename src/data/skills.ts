@@ -18,6 +18,12 @@ export const skillCategories: SkillCategory[] = [
       "SQLAlchemy",
       "SQL",
       "Java",
+      "C++",
+      "JavaScript",
+      "Object-Oriented Programming",
+      "Data Structures & Algorithms",
+      "SDLC",
+      "pytest",
     ],
   },
 
@@ -34,6 +40,9 @@ export const skillCategories: SkillCategory[] = [
       "Vector Search",
       "FAISS",
       "Ollama",
+      "LiteLLM",
+      "Faster-Whisper",
+      "Streamlit",
     ],
   },
 
@@ -76,23 +85,33 @@ export const skillCategories: SkillCategory[] = [
       "Git",
       "GitHub",
       "VS Code",
-      "Streamlit",
       "Linux",
     ],
   },
 
   {
-    title: "Currently Learning",
+    title: "Systems Engineering & Cybersecurity",
 
     description:
-      "Technologies and engineering practices I'm actively developing through coursework and projects.",
+      "Systems engineering and security practices applied through projects and hands-on work.",
 
     skills: [
-      "Cloud Computing",
-      "AWS",
-      "Docker",
-      "CI/CD",
+      "Systems Engineering",
       "Cybersecurity",
+      "OWASP Juice Shop",
+      "Network Fundamentals",
+      "Security Testing",
+      "Docker",
+      "Linux",
+      "Windows",
+      "Hardware Diagnostics",
+      "JWT",
+      "Authentication & Authorization",
     ],
+  },
+  {
+    title: "Native App Development",
+    description: "Building native applications with Apple's Swift frameworks.",
+    skills: ["Swift", "SwiftUI", "SwiftData"],
   },
 ];

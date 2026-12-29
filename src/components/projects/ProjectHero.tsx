@@ -23,13 +23,7 @@ export default function ProjectHero({ project }: Props) {
       </p>
 
       <div className="mt-10 flex flex-wrap gap-4">
-        <Link
-          href={project.github}
-          target="_blank"
-          className="rounded-xl bg-cyan-500 px-6 py-3 font-semibold transition hover:bg-cyan-400"
-        >
-          View GitHub
-        </Link>
+        {project.github && <Link href={project.github} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-cyan-500 px-6 py-3 font-semibold transition hover:bg-cyan-400">View GitHub</Link>}
 
         <Link
           href="/#projects"
@@ -39,10 +33,10 @@ export default function ProjectHero({ project }: Props) {
         </Link>
       </div>
       
-    <BrowserFrame
+    {project.image && <BrowserFrame
         src={project.image}
         alt={project.title}
-    />
+    />}
     </section>
   );
 }

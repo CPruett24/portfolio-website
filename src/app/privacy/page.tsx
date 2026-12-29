@@ -119,7 +119,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="text-2xl font-semibold text-white">
-            Children's Privacy
+            Children&apos;s Privacy
           </h2>
 
           <p className="mt-3">

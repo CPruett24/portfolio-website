@@ -8,48 +8,11 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    year: "2023-2024",
-    title: "Assembler",
-    company: "Contec, Inc.",
+    year: "May 2026–Present; prior appointments: August 2023–August 2024, May–August 2025, December 2025",
+    title: "Electronics Assembler / Summer Intern",
+    company: "Contec Americas",
     description:
-      "Assembled, tested, and inspected industrial computer systems while following engineering documentation, bills of materials, quality procedures, and manufacturing standards. Verified hardware configurations, identified discrepancies, and documented issues for resolution.",
-
-    technologies: [
-      "Hardware Assembly",
-      "Hardware Verification",
-      "Quality Assurance",
-      "Technical Documentation"
-    ]
+      "Assemble computers, servers, monitors, and specialized electronics to engineering specifications, processing 1–3 work orders per day depending on build complexity. Verify components and configurations against drawings, schematics, bills of materials, and work instructions. Perform functional tests and quality inspections with electronic test equipment and diagnostic tools; document nonconforming materials and support corrective actions. Use NetSuite for work orders, bills of materials, inventory, and production traceability; support kitting, packaging, and shipment preparation. Follow ESD, PPE, and contamination controls in ISO Class 8 anteroom and ISO Class 7 cleanroom environments, and participate in Kaizen initiatives.",
+    technologies: ["NetSuite", "Hardware Diagnostics", "Functional Testing", "BOMs & Schematics", "ESD Controls", "ISO Class 7/8 Cleanrooms", "Quality Assurance", "Kaizen"],
   },
-
-  {
-    year: "2026",
-    title: "Summer Intern",
-    company: "Contec, Inc.",
-    description:
-      "Performed assembly, testing, and quality verification of industrial computer systems while using diagnostic software and testing equipment to troubleshoot hardware issues. Worked within controlled ESD environments and followed technical documentation and established quality procedures.",
-
-    technologies: [
-      "Hardware Testing",
-      "Troubleshooting",
-      "Diagnostic Software",
-      "ESD Procedures"
-    ]
-  },
-
-  {
-    year: "2024-2026",
-    title: "Computer Science Student",
-    company: "University",
-
-    description:
-      "Pursuing a Computer Science degree with coursework spanning artificial intelligence, machine learning, algorithms, databases, cybersecurity, software engineering, and software architecture.",
-
-    technologies: [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Algorithms",
-      "Databases"
-    ]
-  }
 ];

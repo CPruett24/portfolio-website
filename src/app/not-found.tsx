@@ -20,7 +20,7 @@ export default function NotFound() {
         </h1>
 
         <p className="mt-8 text-lg leading-8 text-slate-400">
-          The page you're looking for doesn't exist, may have been moved,
+          The page you&apos;re looking for doesn&apos;t exist, may have been moved,
           or the link you followed is no longer available.
         </p>
 

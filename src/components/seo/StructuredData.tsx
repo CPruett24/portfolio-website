@@ -11,8 +11,13 @@ export default function StructuredData() {
 
     jobTitle: "Software Engineer",
 
+    alumniOf: [
+      { "@type": "CollegeOrUniversity", name: "Florida Atlantic University" },
+      { "@type": "CollegeOrUniversity", name: "Eastern Florida State College" },
+    ],
+
     description:
-      "Software Engineer specializing in Artificial Intelligence, Backend Engineering, Machine Learning, and scalable software systems.",
+      "Florida Atlantic University Computer Science graduate, magna cum laude, with minors in Artificial Intelligence and Cybersecurity. Seeking full-time software engineering, systems engineering, AI/ML, and cybersecurity roles.",
 
     knowsAbout: [
       "Artificial Intelligence",
@@ -25,11 +30,16 @@ export default function StructuredData() {
       "Backend Development",
       "SQL",
       "Software Architecture",
+      "Cybersecurity",
+      "Systems Engineering",
+      "Swift",
+      "SwiftUI",
+      "SwiftData",
     ],
 
     sameAs: [
       "https://github.com/CPruett24",
-      "https://www.linkedin.com/in/chandler-pruett-2a1145345/",
+      "https://www.linkedin.com/in/chandler-pruett",
     ],
   };
 

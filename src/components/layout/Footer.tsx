@@ -62,7 +62,7 @@ export default function Footer() {
           </Link>
 
           <Link
-            href="https://www.linkedin.com/in/chandler-pruett-2a1145345/"
+            href="https://www.linkedin.com/in/chandler-pruett"
             target="_blank"
             rel="noopener noreferrer"
             className={`transition hover:text-cyan-400 ${focusClasses}`}

@@ -53,13 +53,14 @@ export default function ProjectOverview({
             Repository
           </p>
 
-          <Link
+          {project.github ? <Link
             href={project.github}
             target="_blank"
+            rel="noopener noreferrer"
             className="mt-2 inline-block text-lg font-semibold text-cyan-400 hover:underline"
           >
             View on GitHub →
-          </Link>
+          </Link> : <span className="mt-2 inline-block text-slate-400">Not publicly linked</span>}
         </div>
 
       </div>

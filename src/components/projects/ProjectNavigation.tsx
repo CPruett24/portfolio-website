@@ -1,53 +1,27 @@
 "use client";
 
-const sections = [
-  {
-    id: "overview",
-    title: "Overview",
-  },
-  {
-    id: "timeline",
-    title: "Timeline",
-  },
-  {
-    id: "problem",
-    title: "Problem",
-  },
-  {
-    id: "solution",
-    title: "Solution",
-  },
-  {
-    id: "architecture",
-    title: "Architecture",
-  },
-  {
-    id: "features",
-    title: "Features",
-  },
-  {
-    id: "technology",
-    title: "Technology",
-  },
-  {
-    id: "engineering",
-    title: "Engineering",
-  },
-  {
-    id: "challenges",
-    title: "Challenges",
-  },
-  {
-    id: "lessons",
-    title: "Lessons",
-  },
-  {
-    id: "future",
-    title: "Future",
-  },
-];
+import type { Project } from "@/types/projects";
 
-export default function ProjectNavigation() {
+export default function ProjectNavigation({ project }: { project: Project }) {
+  const sections = [
+    { id: "overview", title: "Overview" },
+    { id: "timeline", title: "Timeline" },
+    { id: "problem", title: "Problem" },
+    { id: "solution", title: "Solution" },
+    { id: "architecture", title: "Architecture" },
+    ...(project.capabilityGroups
+      ? [
+          { id: "implemented", title: "Implemented" },
+          { id: "partial", title: "Partial" },
+          { id: "planned", title: "Planned" },
+        ]
+      : [{ id: "features", title: "Features" }]),
+    { id: "technology", title: "Technology" },
+    { id: "engineering", title: "Engineering" },
+    { id: "challenges", title: "Challenges" },
+    { id: "lessons", title: "Lessons" },
+    { id: "future", title: "Future" },
+  ];
   return (
     <aside className="sticky top-32 hidden h-fit lg:block">
       <h3 className="mb-6 text-sm font-semibold uppercase tracking-[0.25em] text-slate-400">

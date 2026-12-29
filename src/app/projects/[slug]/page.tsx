@@ -42,12 +42,12 @@ export async function generateMetadata({
 
       url: `https://chandlerpruett.com/projects/${project.slug}`,
 
-      images: [
+      ...(project.image ? { images: [
         {
           url: project.image,
           alt: project.title,
         },
-      ],
+      ] } : {}),
     },
 
     twitter: {
@@ -58,7 +58,7 @@ export async function generateMetadata({
       description:
         project.tagline || project.shortDescription,
 
-      images: [project.image],
+      ...(project.image ? { images: [project.image] } : {}),
     },
   };
 }

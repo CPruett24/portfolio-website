@@ -87,9 +87,8 @@ export default function DeveloperDashboard() {
               </h3>
 
               <p className="mt-2 text-sm leading-7 text-slate-400">
-                Modular AI assistant with voice interaction,
-                persistent memory, local LLMs,
-                and intelligent automation.
+                Local-first AI platform with persistent memory, voice interaction,
+                and evidence-backed developer assistance.
               </p>
 
             </div>
@@ -138,7 +137,8 @@ export default function DeveloperDashboard() {
 
               <p>✓ Software Engineering</p>
               <p>✓ Artificial Intelligence</p>
-              <p>✓ Backend Development</p>
+              <p>✓ Systems Engineering</p>
+              <p>✓ Cybersecurity</p>
               <p>✓ Full-Time Opportunities</p>
 
             </div>

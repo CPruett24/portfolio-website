@@ -11,7 +11,7 @@ export default function Skills() {
       <SectionHeading
         eyebrow="Technical Skills"
         title="Technologies I Work With"
-        subtitle="A collection of the technologies, tools, and concepts I've used through coursework, internships, and personal projects."
+        subtitle="Technologies and practices applied through professional experience and engineering projects."
       />
 
       <div className="mt-16 grid gap-8 lg:grid-cols-2">

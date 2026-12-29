@@ -7,6 +7,8 @@ type Props = {
 export default function ProjectMetrics({
   project,
 }: Props) {
+  if (project.metrics.length === 0) return null;
+
   return (
     <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
       {project.metrics.map((metric) => (

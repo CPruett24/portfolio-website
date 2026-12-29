@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Software Engineer specializing in Artificial Intelligence, Backend Development, Machine Learning, and scalable software systems. Creator of JARVIS, AI-powered applications, and modern full-stack software.",
+    "Florida Atlantic University Computer Science graduate, magna cum laude, with minors in Artificial Intelligence and Cybersecurity. Seeking full-time software engineering, systems engineering, AI/ML, and cybersecurity roles.",
 
   keywords: [
     "Chandler Pruett",
@@ -41,6 +41,9 @@ export const metadata: Metadata = {
     "Flask",
     "SQL",
     "Software Architecture",
+    "Cybersecurity",
+    "Systems Engineering",
+    "Swift",
     "AI",
     "JARVIS",
     "Portfolio",
@@ -81,7 +84,7 @@ export const metadata: Metadata = {
     title: "Chandler Pruett | Software Engineer",
 
     description:
-      "Software Engineer specializing in Artificial Intelligence, Backend Development, and scalable software architecture.",
+      "Computer Science graduate magna cum laude focused on software and systems engineering, AI and machine learning, and cybersecurity.",
 
     images: [
       {
@@ -99,7 +102,7 @@ export const metadata: Metadata = {
     title: "Chandler Pruett | Software Engineer",
 
     description:
-      "Software Engineer specializing in AI, Backend Engineering, and modern software systems.",
+      "Computer Science graduate magna cum laude seeking full-time engineering opportunities in software, systems, AI/ML, and cybersecurity.",
 
     images: ["/og-image.png"],
   },

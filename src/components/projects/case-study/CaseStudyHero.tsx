@@ -29,7 +29,7 @@ export default function CaseStudyHero({ project }: Props) {
 
       </div>
 
-      <div className="overflow-hidden rounded-3xl border border-white/10">
+      {project.image && <div className="overflow-hidden rounded-3xl border border-white/10">
         <Image
           src={project.image}
           alt={project.title}
@@ -37,7 +37,7 @@ export default function CaseStudyHero({ project }: Props) {
           height={900}
           className="w-full object-cover"
         />
-      </div>
+      </div>}
 
       <div className="flex flex-wrap gap-3">
         {project.technologies.map((tech) => (
@@ -45,15 +45,16 @@ export default function CaseStudyHero({ project }: Props) {
         ))}
       </div>
 
-      <div className="flex gap-6">
+      {project.github && <div className="flex gap-6">
         <Link
           href={project.github}
           target="_blank"
+          rel="noopener noreferrer"
           className="rounded-xl bg-cyan-500 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-400"
         >
           View GitHub
         </Link>
-      </div>
+      </div>}
 
     </section>
   );

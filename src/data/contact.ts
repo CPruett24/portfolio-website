@@ -4,9 +4,9 @@ export const contact = {
   title: "Let's Build Something Great Together",
 
   description:
-    "I'm currently seeking full-time Software Engineering opportunities where I can contribute, continue learning, and help build impactful software.",
+    "I'm seeking full-time roles in software engineering, systems engineering, artificial intelligence and machine learning, and cybersecurity.",
 
-  availability: "Open to Full-Time Software Engineering Opportunities",
+  availability: "Open to Full-Time Software, Systems, AI/ML, and Cybersecurity Roles",
 
   links: [
     {
@@ -23,6 +23,11 @@ export const contact = {
       title: "LinkedIn",
       value: "Connect with me",
       href: siteConfig.linkedin,
+    },
+    {
+      title: "Portfolio",
+      value: "chandlerpruett.com",
+      href: siteConfig.portfolio,
     },
   ],
 };

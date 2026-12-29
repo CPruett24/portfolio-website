@@ -47,8 +47,13 @@ export type Project = {
 
   technologies: string[];
 
-  github: string;
-  image: string;
+  github?: string;
+  image?: string;
+  capabilityGroups?: {
+    implemented: string[];
+    partial: string[];
+    planned: string[];
+  };
 
   featured: boolean;
 };

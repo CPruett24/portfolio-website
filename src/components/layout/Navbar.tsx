@@ -103,8 +103,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setOpen(!open)}
-              aria-label="Toggle navigation menu"
-              aria-haspopup="menu"
+              aria-label={open ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={open}
               aria-controls="mobile-navigation"
               className={`rounded-lg border border-white/10 p-2 transition hover:border-cyan-400 ${focusClasses}`}
@@ -119,6 +118,7 @@ export default function Navbar() {
         <div
           id="mobile-navigation"
           aria-hidden={!open}
+          inert={!open}
           className={`overflow-hidden transition-all duration-300 ${
             open ? "max-h-96 border-t border-white/10" : "max-h-0"
           }`}
@@ -150,7 +150,7 @@ export default function Navbar() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/chandler-pruett-2a1145345/"
+              href={siteConfig.linkedin}
               target="_blank"
               rel="noopener noreferrer"
               className={`rounded-lg px-3 py-3 text-slate-300 transition hover:bg-slate-800 hover:text-cyan-400 ${focusClasses}`}

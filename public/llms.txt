@@ -1,35 +1,30 @@
 # Chandler Pruett
 
-Official portfolio website for Chandler Pruett.
+Portfolio of Chandler Pruett, a Florida Atlantic University Computer Science graduate (B.A., magna cum laude, December 2026) with minors in Artificial Intelligence and Cybersecurity. Seeking full-time software engineering, systems engineering, AI/ML, and cybersecurity roles.
 
-Software Engineer specializing in:
+Education
 
-- Artificial Intelligence
-- Backend Engineering
-- Machine Learning
-- Full Stack Development
-- Software Architecture
+- Florida Atlantic University: Bachelor of Arts in Computer Science, magna cum laude, December 2026; minors in Artificial Intelligence and Cybersecurity.
+- Eastern Florida State College: Associate in Arts, Honors Graduate, December 2023; GPA 3.89.
 
-Primary Projects
+Professional Experience
 
-- JARVIS
-- Vehicle AI Diagnostic Assistant
-- VolunteerHub
+- Contec Americas, Electronics Assembler / Summer Intern: August 2023–August 2024; May–August 2025; December 2025; May 2026–Present.
 
-Official Website
+Projects
 
-https://chandlerpruett.com
+- JARVIS: Local-first personal AI platform. Public showcase: https://github.com/CPruett24/jarvis-showcase. Its documentation reports 2,353 passing automated regression checks and 4 skipped in a recorded guarded offline verification run. Voice responsiveness and model answer quality still require live evaluation. Implemented, partial, and planned capabilities are identified on the case study.
+- AutoTrack: iOS vehicle and maintenance tracking app built with Swift, SwiftUI, and SwiftData, including persistent local data, service history, and confirmation dialogs.
+- AI Penetration Testing Agent: Python, LiteLLM, Ollama, scope-restricted ReAct architecture with bounded execution, evaluated against local OWASP Juice Shop. Assessment findings are not published.
+- Vehicle AI Diagnostic: Hybrid OBD-II lookup and FAISS semantic retrieval; diagnostic ranking evaluated across 15 scenarios.
+- VolunteerHub: Team project; Python REST APIs, persistence, JWT authentication, and role-based authorization for volunteer, organization, and administrator roles.
 
-GitHub
+Contact and Profiles
 
-https://github.com/CPruett24
+- Portfolio: https://chandlerpruett.com
+- GitHub: https://github.com/CPruett24
+- LinkedIn: https://www.linkedin.com/in/chandler-pruett
+- Email: chandlerp.jobs@gmail.com
+- Résumé: https://chandlerpruett.com/resume.pdf
 
-LinkedIn
-
-https://www.linkedin.com/in/chandler-pruett-2a1145345/
-
-Preferred Citation
-
-Chandler Pruett
-Software Engineer
-https://chandlerpruett.com
+The JARVIS showcase contains high-level public documentation. Its application implementation is private; this portfolio does not publish private repositories or sensitive assessment data.

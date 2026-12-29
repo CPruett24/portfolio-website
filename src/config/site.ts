@@ -1,18 +1,12 @@
 export const siteConfig = {
   name: "Chandler Pruett",
-
-  title: "Software Engineer • AI • Backend • Full-Stack",
-
+  title: "Software Engineer • Systems • AI/ML • Cybersecurity",
   description:
-    "Computer Science student passionate about AI, backend engineering, and building scalable software.",
-
+    "Florida Atlantic University computer science graduate, magna cum laude, seeking full-time software engineering, systems engineering, AI/ML, and cybersecurity roles.",
   email: "chandlerp.jobs@gmail.com",
-
   github: "https://github.com/CPruett24",
-
-  linkedin: "https://www.linkedin.com/in/chandler-pruett-2a1145345/",
-
+  linkedin: "https://www.linkedin.com/in/chandler-pruett",
+  portfolio: "https://chandlerpruett.com",
   resume: "/resume.pdf",
-
   location: "Florida, USA",
 };
